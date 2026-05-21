@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FeedMob | 让信息流动更聪明</title>
+  <meta name="description" content="FeedMob 是一个更高效的信息聚合与分发平台，帮助团队从海量信息中快速发现价值。" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #111a33;
+      --text: #e9edf8;
+      --muted: #9fb0d8;
+      --brand: #6ea8fe;
+      --brand2: #8b5cf6;
+      --ok: #34d399;
+      --line: #27345d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background: radial-gradient(1200px 600px at 20% -10%, #1a2a5e 0%, transparent 60%),
+                  radial-gradient(900px 500px at 90% -20%, #3b2069 0%, transparent 55%),
+                  var(--bg);
+      line-height: 1.65;
+    }
+    .container { width: min(1080px, 92%); margin: 0 auto; }
+    header { padding: 72px 0 36px; }
+    .badge {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--brand), var(--brand2));
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: .2px;
+    }
+    h1 {
+      font-size: clamp(34px, 6vw, 56px);
+      margin: 16px 0 12px;
+      line-height: 1.08;
+    }
+    .subtitle { color: var(--muted); font-size: clamp(17px, 2.4vw, 22px); max-width: 760px; }
+    .cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      color: var(--text);
+      font-weight: 600;
+    }
+    .btn.primary { background: linear-gradient(90deg, var(--brand), var(--brand2)); border: none; }
+
+    section { padding: 22px 0 8px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .card {
+      background: color-mix(in oklab, var(--card) 92%, black 8%);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card h3 { margin: 4px 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); }
+
+    .list { margin: 0; padding-left: 18px; color: var(--muted); }
+    .list li { margin: 8px 0; }
+
+    .highlight {
+      margin-top: 18px;
+      background: linear-gradient(180deg, rgba(110,168,254,0.12), rgba(139,92,246,0.08));
+      border: 1px solid #3f4f86;
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    footer {
+      margin-top: 34px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      padding: 20px 0 42px;
+      font-size: 14px;
+    }
+    .ok { color: var(--ok); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">FeedMob</span>
+      <h1>让每一条信息，都更快变成行动</h1>
+      <p class="subtitle">
+        FeedMob 是面向个人与团队的信息聚合与分发平台，连接 RSS、社媒、博客、行业情报等多源数据，
+        用自动化规则 + 智能摘要，帮助你从“信息过载”走向“决策清晰”。
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#about">了解 FeedMob</a>
+        <a class="btn" href="#features">查看功能</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="card">
+        <h3>FeedMob 是什么？</h3>
+        <p>
+          FeedMob 提供一站式的信息采集、过滤、整理、分发能力：
+          把分散在不同渠道的内容集中到统一工作台，通过标签、规则和智能处理，
+          让团队在同一上下文里协作，而不是在多个应用之间反复切换。
+        </p>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="grid">
+        <article class="card">
+          <h3>多源聚合</h3>
+          <p>支持 RSS、新闻站点、博客、社媒动态等信号统一接入，实时更新。</p>
+        </article>
+        <article class="card">
+          <h3>智能筛选</h3>
+          <p>按关键词、主题、来源可信度与优先级自动过滤噪音，保留高价值信息。</p>
+        </article>
+        <article class="card">
+          <h3>快速摘要</h3>
+          <p>将长文与复杂动态压缩为可读摘要，突出结论、机会点与风险提示。</p>
+        </article>
+        <article class="card">
+          <h3>协同分发</h3>
+          <p>一键推送到团队频道、知识库或周报系统，减少信息孤岛。</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="highlight">
+        <strong class="ok">适用场景：</strong>
+        <ul class="list">
+          <li>产品/运营团队做竞品监控与趋势追踪</li>
+          <li>投资研究团队做行业信号捕捉与预警</li>
+          <li>内容团队做选题挖掘与资料沉淀</li>
+          <li>创始人/管理层做高密度信息决策支持</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> FeedMob. Built for faster insight and smarter execution.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
